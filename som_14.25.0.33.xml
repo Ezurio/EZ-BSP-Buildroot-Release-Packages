@@ -3,7 +3,7 @@
 
   <remote  name="origin" fetch="https://github.com/Ezurio" />
 
-  <default remote="origin" revision="refs/tags/LRD-REL-14.25.0.32" />
+  <default remote="origin" revision="refs/tags/LRD-REL-14.25.0.33" />
 
   <project path="som-external"
            name="som-external.git" />
